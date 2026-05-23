@@ -1,0 +1,36 @@
+#quick_resolution_presets_txt2img,
+#quick_resolution_presets_img2img {
+    margin-top: 6px;
+}
+
+#quick_resolution_presets_txt2img .quick-resolution-presets-row,
+#quick_resolution_presets_img2img .quick-resolution-presets-row {
+    align-items: stretch;
+    gap: 8px;
+    margin: 4px 0;
+}
+
+#quick_resolution_presets_txt2img .quick-resolution-presets-label-wrap,
+#quick_resolution_presets_img2img .quick-resolution-presets-label-wrap {
+    flex: 0 0 44px;
+    min-width: 44px;
+}
+
+#quick_resolution_presets_txt2img .quick-resolution-presets-label,
+#quick_resolution_presets_img2img .quick-resolution-presets-label {
+    align-items: center;
+    display: flex;
+    font-weight: 600;
+    height: 100%;
+    justify-content: center;
+    opacity: 0.8;
+}
+
+#quick_resolution_presets_txt2img button.quick-resolution-presets-button,
+#quick_resolution_presets_img2img button.quick-resolution-presets-button {
+    flex: 1 1 90px;
+    min-width: 86px;
+    padding-left: 8px;
+    padding-right: 8px;
+    white-space: nowrap;
+}
